@@ -216,5 +216,5 @@ return [
     'Jurc' => __('Jurchen'),
     'Pcun' => __('Proto-Cuneiform'),
     'Seal' => __('(Small) Seal'),
-
+    'Sunu' => __('Sunuwar'),
 ];
