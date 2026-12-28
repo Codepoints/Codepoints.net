@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: codepoints\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-25 20:43+0000\n"
-"PO-Revision-Date: 2024-03-26 22:56+0100\n"
+"POT-Creation-Date: 2026-12-28 17:20+0100\n"
+"PO-Revision-Date: 2026-12-28 17:32+0100\n"
 "Last-Translator: Manuel Strehl <translate@manuel-strehl.de>\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -16,225 +16,27 @@ msgstr ""
 "X-Crowdin-Language: de\n"
 "X-Crowdin-File: js.pot\n"
 "X-Crowdin-File-ID: 7102\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.9\n"
 
-#: src/js/components/cp-wizard.ts:120
-msgid "What’s the airspeed velocity of an unladen swallow?"
-msgstr "Was ist die Höchstgeschwindigkeit einer unbeladenen Schwalbe?"
+#: src/js/modules/glossary.js:14
+msgid "top"
+msgstr "oben"
 
-#: src/js/components/cp-wizard.ts:121
-msgid "An African, or"
-msgstr "Eine afrikanische oder"
+#: src/js/modules/search.js:16
+msgid "Really remove all selected values?"
+msgstr "Wirklich alle ausgewählten Werte entfernen?"
 
-#: src/js/components/cp-wizard.ts:122
-msgid "A European Swallow?"
-msgstr "Eine Europäische Schwalbe?"
+#: src/js/components/cp-glossary-term.ts:80
+msgid "show definition"
+msgstr "Definition anzeigen"
 
-#: src/js/components/cp-wizard.ts:128
-msgid "Where does the character appear usually?"
-msgstr "Wo taucht das Zeichen üblicherweise auf?"
+#: src/js/components/cp-glossary-term.ts:103
+msgid "no information found for this term"
+msgstr "keine Information zu diesem Begriff gefunden"
 
-#: src/js/components/cp-wizard.ts:129
-msgid "Africa <small>(without Arabic)</small>"
-msgstr "Afrika <small>(ohne Arabisch)</small>"
-
-#: src/js/components/cp-wizard.ts:130
-msgid "America <small>(originally, <i>e. g.</i> Cherokee, not Latin)</small>"
-msgstr ""
-"Amerika <small>(ursprünglich, <i>z.B.</i> Cherokee, nicht lateinisch)</small>"
-
-#: src/js/components/cp-wizard.ts:131
-msgid "Europe <small>(Latin, Cyrillic, …)</small>"
-msgstr "Europa <small>(lateinisch, kyrillisch, ...)</small>"
-
-#: src/js/components/cp-wizard.ts:132
-msgid "Middle East"
-msgstr "Mittlerer Osten"
-
-#: src/js/components/cp-wizard.ts:133
-msgid "Central Asia"
-msgstr "Zentralasien"
-
-#: src/js/components/cp-wizard.ts:134
-msgid "East Asia <small>(Chinese, Korean, Japanese, …)</small>"
-msgstr "Ostasien <small>(chinesisch, koreanisch, japanisch, ...)</small>"
-
-#: src/js/components/cp-wizard.ts:135
-msgid "South Asia <small>(Indian)</small>"
-msgstr "Südasien <small>(indisch)</small>"
-
-#: src/js/components/cp-wizard.ts:136
-msgid "Southeast Asia <small>(Thai, Khmer, …)</small>"
-msgstr "Südostasien <small>(thai, khmer, ...)</small>"
-
-#: src/js/components/cp-wizard.ts:137
-msgid "Philippines, Indonesia, Oceania"
-msgstr "Philippinen, Indonesien, Ozeanien"
-
-#: src/js/components/cp-wizard.ts:138
-msgid "Nowhere specific"
-msgstr "Nirgendwo besonders"
-
-#: src/js/components/cp-wizard.ts:139 src/js/components/cp-wizard.ts:151
-#: src/js/components/cp-wizard.ts:168 src/js/components/cp-wizard.ts:189
-#: src/js/components/cp-wizard.ts:205 src/js/components/cp-wizard.ts:219
-#: src/js/components/cp-wizard.ts:234 src/js/components/cp-wizard.ts:259
-msgid "I don’t know"
-msgstr "Ich weiß nicht"
-
-#: src/js/components/cp-wizard.ts:148
-msgid "Is it a number of any kind?"
-msgstr "Ist es irgendeine Art von Nummer?"
-
-#: src/js/components/cp-wizard.ts:149 src/js/components/cp-wizard.ts:203
-msgid "Yes"
-msgstr "Ja"
-
-#: src/js/components/cp-wizard.ts:150 src/js/components/cp-wizard.ts:204
-msgid "No"
-msgstr "Nein"
-
-#: src/js/components/cp-wizard.ts:162
-msgid "Has the character a case (upper, lower, title)?"
-msgstr "Ist das Zeichen Groß- oder Kleinbuchstabe?"
-
-#: src/js/components/cp-wizard.ts:163
-msgid "Yes, it’s lowercase"
-msgstr "Ja, es ist ein Kleinbuchstabe"
-
-#: src/js/components/cp-wizard.ts:164
-msgid "Yes, it’s uppercase"
-msgstr "Ja, es ist ein Großbuchstabe"
-
-#: src/js/components/cp-wizard.ts:165
-msgid "Yes, it’s titlecase"
-msgstr "Ja, es ist ein Titelbuchstabe"
-
-#: src/js/components/cp-wizard.ts:166
-msgid "Yes, but I don’t know the case"
-msgstr "Ja, aber ich weiß nicht welches davon"
-
-#: src/js/components/cp-wizard.ts:167
-msgid "No, it’s uncased"
-msgstr "Nein, das trifft nicht zu"
-
-#: src/js/components/cp-wizard.ts:185
-msgid "Is the character some kind of symbol or dingbat?"
-msgstr "Ist das Zeichen eine Art Symbol oder Dingbat?"
-
-#: src/js/components/cp-wizard.ts:186
-msgid "Yes <small>(It isn’t part of usually written text)</small>"
-msgstr ""
-"Ja <small>(es taucht üblicherweise nicht in Schriftstücken auf)</small>"
-
-#: src/js/components/cp-wizard.ts:187
-msgid "No <small>(But it is some kind of control character)</small>"
-msgstr "Nein <small>(aber es ist eine Art Steuerzeichen)</small>"
-
-#: src/js/components/cp-wizard.ts:188
-msgid "No <small>(It may appear in text, like letters or punctuation)</small>"
-msgstr ""
-"Nein <small>(es taucht auch in Text auf, wie Buchstaben oder Interpunktion)</"
-"small>"
-
-#: src/js/components/cp-wizard.ts:202
-msgid "Is the character some kind of punctuation?"
-msgstr "Ist das Zeichen eine Art Interpunktion?"
-
-#: src/js/components/cp-wizard.ts:216
-msgid "Is the character incomplete on its own, like a diacritic sign?"
-msgstr "Ist das Zeichen für sich allein unvollständig, wie Umlaut-Punkte?"
-
-#: src/js/components/cp-wizard.ts:217
-msgid "Yes <small>(It’s usually found together with another character)</small>"
-msgstr ""
-"Ja <small>(es findet sich üblicherweise zusammen mit anderen Zeichen)</small>"
-
-#: src/js/components/cp-wizard.ts:218
-msgid "No <small>(It stands on its own)</small>"
-msgstr "Nein <small>(es steht für sich allein)</small>"
-
-#: src/js/components/cp-wizard.ts:230
-msgid "Is the character composed of two others?"
-msgstr "Ist das Zeichen aus zwei anderen zusammengesetzt?"
-
-#: src/js/components/cp-wizard.ts:231
-msgid "Yes <small>(It is based on two or more other characters)</small>"
-msgstr "Ja <small>(es basiert auf zwei oder mehr anderen Zeichen)</small>"
-
-#: src/js/components/cp-wizard.ts:232
-msgid ""
-"Sort of <small>(It’s got some quiggly lines or dots, like “Ä” or “ٷ”)</small>"
-msgstr ""
-"So ungefähr <small>(es hat so komische Haken und Punkte wie „Ä“ oder „ٷ“)</"
-"small>"
-
-#: src/js/components/cp-wizard.ts:233
-msgid "No <small>(It is a genuine character)</small>"
-msgstr "Nein <small>(es ist ein lupenreines Zeichen)</small>"
-
-#: src/js/components/cp-wizard.ts:245
-msgid ""
-"Off the top of your head, can the character be confused with another one?"
-msgstr ""
-"Aus dem Bauch raus, kann das Zeichen mit anderen Zeichen verwechselt werden?"
-
-#: src/js/components/cp-wizard.ts:246
-msgid "Yes <small>(Like latin “A” and greek “Α”, alpha)</small>"
-msgstr "Ja <small>(wie lateinisches „A“ und griechisches „Α“, Alpha)</small>"
-
-#: src/js/components/cp-wizard.ts:247
-msgid "No <small>(I have no such pair in mind)</small>"
-msgstr "Nein <small>(mir fällt kein solches Paar ein)</small>"
-
-#: src/js/components/cp-wizard.ts:256
-msgid "Is it an archaic character or is it in use today?"
-msgstr "Ist ein altertümliches Zeichen oder wird es noch verwendet?"
-
-#: src/js/components/cp-wizard.ts:257
-msgid "Yep, noone would use that anymore!"
-msgstr "Ja, das würde heute keiner mehr verwenden!"
-
-#: src/js/components/cp-wizard.ts:258
-msgid "Nah, seen it yesterday in the newspaper"
-msgstr "Nö, hab’s erst gestern in der Zeitung gesehen"
-
-#: src/js/components/cp-wizard.ts:270
-msgid "Do you know the number of strokes the character has?"
-msgstr "Weißt du, wie viele Striche das Zeichen hat?"
-
-#: src/js/components/cp-wizard.ts:271
-msgid "This much"
-msgstr "So viele"
-
-#: src/js/components/cp-wizard.ts:272
-msgid "Nope, never counted them"
-msgstr "Nö, hab’ sie noch nie gezählt"
-
-#: src/js/components/cp-wizard.ts:282
-msgid "Do you happen to know the meaning of the character?"
-msgstr "Kennst du zufällig die Bedeutung des Zeichens?"
-
-#: src/js/components/cp-wizard.ts:283
-msgid "This is (part of) what I’m looking for"
-msgstr "Das ist (ein Teil von dem) wonach ich suche"
-
-#: src/js/components/cp-wizard.ts:284
-msgid "I don’t speak that language"
-msgstr "Ich spreche diese Sprache nicht"
-
-#: src/js/components/cp-wizard.ts:375
-msgid "You search for a specific character?"
-msgstr "Du suchst nach einem speziellen Zeichen?"
-
-#: src/js/components/cp-wizard.ts:376
-msgid "Answer the following questions and we try to figure out candidates."
-msgstr ""
-"Beantworte die folgenden Fragen und wir versuchen, Kandidaten zu finden."
-
-#: src/js/components/cp-wizard.ts:389
-msgid "Enough questions! Search now."
-msgstr "Genug Fragen! Jetzt suchen."
+#: src/js/components/cp-copy.ts:36
+msgid "copied"
+msgstr "kopiert"
 
 #: src/js/components/cp-representations.ts:31
 msgid "RFC 5137"
@@ -305,34 +107,38 @@ msgid "PHP"
 msgstr "PHP"
 
 #: src/js/components/cp-representations.ts:66
+msgid "PostgreSQL"
+msgstr "PostgreSQL"
+
+#: src/js/components/cp-representations.ts:79
 msgid "PowerShell"
 msgstr "PowerShell"
 
-#: src/js/components/cp-representations.ts:68
+#: src/js/components/cp-representations.ts:81
 msgid "Python"
 msgstr "Python"
 
-#: src/js/components/cp-representations.ts:70
+#: src/js/components/cp-representations.ts:83
 msgid "Ruby"
 msgstr "Ruby"
 
-#: src/js/components/cp-representations.ts:72
+#: src/js/components/cp-representations.ts:85
 msgid "Rust"
 msgstr "Rust"
 
-#: src/js/components/cp-representations.ts:184
+#: src/js/components/cp-representations.ts:150
 msgid "(click value to copy)"
 msgstr "(Wert klicken zum Kopieren)"
 
-#: src/js/components/cp-representations.ts:221
+#: src/js/components/cp-representations.ts:192
 msgid "remove from favorites"
 msgstr "aus Favoriten entfernen"
 
-#: src/js/components/cp-representations.ts:222
+#: src/js/components/cp-representations.ts:193
 msgid "add to favorites (will be shown by default)"
 msgstr "zu Favoriten hinzufügen (wird automatisch angezeigt)"
 
-#: src/js/components/cp-representations.ts:233
+#: src/js/components/cp-representations.ts:204
 msgid ""
 "Click the star button next to each label to set this representation as "
 "favorite or remove it from the favorites."
@@ -340,11 +146,11 @@ msgstr ""
 "Klicke den Sternknopf neben der Beschriftung, um diese Darstellung als "
 "Favorit zu markieren oder aus den Favoriten zu entfernen."
 
-#: src/js/components/cp-representations.ts:234
+#: src/js/components/cp-representations.ts:205
 msgid "Favorites will be shown initially."
 msgstr "Favoriten werden anfangs automatisch angezeigt."
 
-#: src/js/components/cp-representations.ts:235
+#: src/js/components/cp-representations.ts:206
 msgid ""
 "(Favorites are stored locally on your computer and never sent over the "
 "internet.)"
@@ -352,13 +158,21 @@ msgstr ""
 "(Favoriten werden auf deinem Computer gespeichert und niemals über das "
 "Internet übertragen.)"
 
-#: src/js/components/cp-representations.ts:240
+#: src/js/components/cp-representations.ts:211
 msgid "hide all but favorites"
 msgstr "alle außer Favoriten verstecken"
 
-#: src/js/components/cp-representations.ts:240
+#: src/js/components/cp-representations.ts:211
 msgid "show more"
 msgstr "mehr anzeigen"
+
+#: src/js/components/cp-language.ts:31
+msgid "choose language:"
+msgstr "Sprache wählen:"
+
+#: src/js/components/cp-btn-share.ts:98
+msgid "Share on:"
+msgstr "Teilen auf:"
 
 #: src/js/components/cp-btn-embed.ts:27
 msgid "embed this codepoint"
@@ -396,8 +210,8 @@ msgstr ""
 "Füge einfach die Webadresse dieser Seite in den Editor ein, und der Editor "
 "wird den Rest erledigen:"
 
-#: src/js/components/cp-dialog.ts:61
-#: src/js/components/cp-search-property.ts:105
+#: src/js/components/cp-dialog.ts:62
+#: src/js/components/cp-search-property.ts:134
 msgid "close"
 msgstr "schließen"
 
@@ -405,53 +219,17 @@ msgstr "schließen"
 msgid "click to include or exclude this property"
 msgstr "klicken, um diese Eigenschaft ein- oder auszuschließen"
 
-#: src/js/components/cp-menu.ts:86
-msgid "start page"
-msgstr "Startseite"
+#: src/js/components/cp-search-property.ts:128
+msgid "click to choose a value for this property"
+msgstr "klicken, um einen Wert für diese Eigenschaft zu wählen"
 
-#: src/js/components/cp-menu.ts:89
-msgid "scripts"
-msgstr "Schriften"
+#: src/js/components/cp-search-property.ts:135
+msgid "select all"
+msgstr "alle wählen"
 
-#: src/js/components/cp-menu.ts:92 src/js/components/cp-menu.ts:113
-msgid "search"
-msgstr "suchen"
-
-#: src/js/components/cp-menu.ts:95
-msgid "analyze"
-msgstr "analysieren"
-
-#: src/js/components/cp-menu.ts:98
-msgid "random page"
-msgstr "zufällige Seite"
-
-#: src/js/components/cp-menu.ts:101
-msgid "glossary"
-msgstr "Glossar"
-
-#: src/js/components/cp-menu.ts:104
-msgid "about this site"
-msgstr "über diese Seite"
-
-#: src/js/components/cp-menu.ts:110
-msgid "Search code points:"
-msgstr "Codepunkte suchen:"
-
-#: src/js/components/cp-menu.ts:118
-msgid "Settings"
-msgstr "Einstellungen"
-
-#: src/js/components/cp-glossary-term.ts:80
-msgid "show definition"
-msgstr "Definition anzeigen"
-
-#: src/js/components/cp-glossary-term.ts:103
-msgid "no information found for this term"
-msgstr "keine Information zu diesem Begriff gefunden"
-
-#: src/js/components/cp-language.ts:34
-msgid "choose language:"
-msgstr "Sprache wählen:"
+#: src/js/components/cp-search-property.ts:136
+msgid "deselect all"
+msgstr "alle abwählen"
 
 #: src/js/components/cp-darkmode.ts:30
 msgid "switch to light mode (currently active: dark mode)"
@@ -469,30 +247,256 @@ msgstr "zur dunkeln Ansicht wechseln (aktuell aktiv: Browservorgabe)"
 msgid "dark / light mode:"
 msgstr "dunkle / helle Ansicht:"
 
-#: src/js/components/cp-btn-share.ts:115
-msgid "Share on:"
-msgstr "Teilen auf:"
+#: src/js/components/cp-menu.ts:29
+msgid "start page"
+msgstr "Startseite"
 
-#: src/js/components/cp-copy.ts:36
-msgid "copied"
-msgstr "kopiert"
+#: src/js/components/cp-menu.ts:32
+msgid "scripts"
+msgstr "Schriften"
 
-#: src/js/components/cp-search-property.ts:99
-msgid "click to choose a value for this property"
-msgstr "klicken, um einen Wert für diese Eigenschaft zu wählen"
+#: src/js/components/cp-menu.ts:35 src/js/components/cp-menu.ts:56
+msgid "search"
+msgstr "suchen"
 
-#: src/js/components/cp-search-property.ts:106
-msgid "select all"
-msgstr "alle wählen"
+#: src/js/components/cp-menu.ts:38
+msgid "analyze"
+msgstr "analysieren"
 
-#: src/js/components/cp-search-property.ts:107
-msgid "deselect all"
-msgstr "alle abwählen"
+#: src/js/components/cp-menu.ts:41
+msgid "random page"
+msgstr "zufällige Seite"
 
-#: src/js/modules/search.js:16
-msgid "Really remove all selected values?"
-msgstr "Wirklich alle ausgewählten Werte entfernen?"
+#: src/js/components/cp-menu.ts:44
+msgid "glossary"
+msgstr "Glossar"
 
-#: src/js/modules/glossary.js:14
-msgid "top"
-msgstr "oben"
+#: src/js/components/cp-menu.ts:47
+msgid "about this site"
+msgstr "über diese Seite"
+
+#: src/js/components/cp-menu.ts:53
+msgid "Search code points:"
+msgstr "Codepunkte suchen:"
+
+#: src/js/components/cp-menu.ts:61
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/js/components/cp-wizard.ts:105
+msgid "What’s the airspeed velocity of an unladen swallow?"
+msgstr "Was ist die Höchstgeschwindigkeit einer unbeladenen Schwalbe?"
+
+#: src/js/components/cp-wizard.ts:106
+msgid "An African, or"
+msgstr "Eine afrikanische oder"
+
+#: src/js/components/cp-wizard.ts:107
+msgid "A European Swallow?"
+msgstr "Eine Europäische Schwalbe?"
+
+#: src/js/components/cp-wizard.ts:113
+msgid "Where does the character appear usually?"
+msgstr "Wo taucht das Zeichen üblicherweise auf?"
+
+#: src/js/components/cp-wizard.ts:114
+msgid "Africa <small>(without Arabic)</small>"
+msgstr "Afrika <small>(ohne Arabisch)</small>"
+
+#: src/js/components/cp-wizard.ts:115
+msgid "America <small>(originally, <i>e. g.</i> Cherokee, not Latin)</small>"
+msgstr ""
+"Amerika <small>(ursprünglich, <i>z.B.</i> Cherokee, nicht lateinisch)</small>"
+
+#: src/js/components/cp-wizard.ts:116
+msgid "Europe <small>(Latin, Cyrillic, …)</small>"
+msgstr "Europa <small>(lateinisch, kyrillisch, ...)</small>"
+
+#: src/js/components/cp-wizard.ts:117
+msgid "Middle East"
+msgstr "Mittlerer Osten"
+
+#: src/js/components/cp-wizard.ts:118
+msgid "Central Asia"
+msgstr "Zentralasien"
+
+#: src/js/components/cp-wizard.ts:119
+msgid "East Asia <small>(Chinese, Korean, Japanese, …)</small>"
+msgstr "Ostasien <small>(chinesisch, koreanisch, japanisch, ...)</small>"
+
+#: src/js/components/cp-wizard.ts:120
+msgid "South Asia <small>(Indian)</small>"
+msgstr "Südasien <small>(indisch)</small>"
+
+#: src/js/components/cp-wizard.ts:121
+msgid "Southeast Asia <small>(Thai, Khmer, …)</small>"
+msgstr "Südostasien <small>(thai, khmer, ...)</small>"
+
+#: src/js/components/cp-wizard.ts:122
+msgid "Philippines, Indonesia, Oceania"
+msgstr "Philippinen, Indonesien, Ozeanien"
+
+#: src/js/components/cp-wizard.ts:123
+msgid "Nowhere specific"
+msgstr "Nirgendwo besonders"
+
+#: src/js/components/cp-wizard.ts:124 src/js/components/cp-wizard.ts:136
+#: src/js/components/cp-wizard.ts:153 src/js/components/cp-wizard.ts:174
+#: src/js/components/cp-wizard.ts:190 src/js/components/cp-wizard.ts:204
+#: src/js/components/cp-wizard.ts:219 src/js/components/cp-wizard.ts:244
+msgid "I don’t know"
+msgstr "Ich weiß nicht"
+
+#: src/js/components/cp-wizard.ts:133
+msgid "Is it a number of any kind?"
+msgstr "Ist es irgendeine Art von Nummer?"
+
+#: src/js/components/cp-wizard.ts:134 src/js/components/cp-wizard.ts:188
+msgid "Yes"
+msgstr "Ja"
+
+#: src/js/components/cp-wizard.ts:135 src/js/components/cp-wizard.ts:189
+msgid "No"
+msgstr "Nein"
+
+#: src/js/components/cp-wizard.ts:147
+msgid "Has the character a case (upper, lower, title)?"
+msgstr "Ist das Zeichen Groß- oder Kleinbuchstabe?"
+
+#: src/js/components/cp-wizard.ts:148
+msgid "Yes, it’s lowercase"
+msgstr "Ja, es ist ein Kleinbuchstabe"
+
+#: src/js/components/cp-wizard.ts:149
+msgid "Yes, it’s uppercase"
+msgstr "Ja, es ist ein Großbuchstabe"
+
+#: src/js/components/cp-wizard.ts:150
+msgid "Yes, it’s titlecase"
+msgstr "Ja, es ist ein Titelbuchstabe"
+
+#: src/js/components/cp-wizard.ts:151
+msgid "Yes, but I don’t know the case"
+msgstr "Ja, aber ich weiß nicht welches davon"
+
+#: src/js/components/cp-wizard.ts:152
+msgid "No, it’s uncased"
+msgstr "Nein, das trifft nicht zu"
+
+#: src/js/components/cp-wizard.ts:170
+msgid "Is the character some kind of symbol or dingbat?"
+msgstr "Ist das Zeichen eine Art Symbol oder Dingbat?"
+
+#: src/js/components/cp-wizard.ts:171
+msgid "Yes <small>(It isn’t part of usually written text)</small>"
+msgstr ""
+"Ja <small>(es taucht üblicherweise nicht in Schriftstücken auf)</small>"
+
+#: src/js/components/cp-wizard.ts:172
+msgid "No <small>(But it is some kind of control character)</small>"
+msgstr "Nein <small>(aber es ist eine Art Steuerzeichen)</small>"
+
+#: src/js/components/cp-wizard.ts:173
+msgid "No <small>(It may appear in text, like letters or punctuation)</small>"
+msgstr ""
+"Nein <small>(es taucht auch in Text auf, wie Buchstaben oder Interpunktion)</"
+"small>"
+
+#: src/js/components/cp-wizard.ts:187
+msgid "Is the character some kind of punctuation?"
+msgstr "Ist das Zeichen eine Art Interpunktion?"
+
+#: src/js/components/cp-wizard.ts:201
+msgid "Is the character incomplete on its own, like a diacritic sign?"
+msgstr "Ist das Zeichen für sich allein unvollständig, wie Umlaut-Punkte?"
+
+#: src/js/components/cp-wizard.ts:202
+msgid "Yes <small>(It’s usually found together with another character)</small>"
+msgstr ""
+"Ja <small>(es findet sich üblicherweise zusammen mit anderen Zeichen)</small>"
+
+#: src/js/components/cp-wizard.ts:203
+msgid "No <small>(It stands on its own)</small>"
+msgstr "Nein <small>(es steht für sich allein)</small>"
+
+#: src/js/components/cp-wizard.ts:215
+msgid "Is the character composed of two others?"
+msgstr "Ist das Zeichen aus zwei anderen zusammengesetzt?"
+
+#: src/js/components/cp-wizard.ts:216
+msgid "Yes <small>(It is based on two or more other characters)</small>"
+msgstr "Ja <small>(es basiert auf zwei oder mehr anderen Zeichen)</small>"
+
+#: src/js/components/cp-wizard.ts:217
+msgid ""
+"Sort of <small>(It’s got some quiggly lines or dots, like “Ä” or “ٷ”)</small>"
+msgstr ""
+"So ungefähr <small>(es hat so komische Haken und Punkte wie „Ä“ oder „ٷ“)</"
+"small>"
+
+#: src/js/components/cp-wizard.ts:218
+msgid "No <small>(It is a genuine character)</small>"
+msgstr "Nein <small>(es ist ein lupenreines Zeichen)</small>"
+
+#: src/js/components/cp-wizard.ts:230
+msgid ""
+"Off the top of your head, can the character be confused with another one?"
+msgstr ""
+"Aus dem Bauch raus, kann das Zeichen mit anderen Zeichen verwechselt werden?"
+
+#: src/js/components/cp-wizard.ts:231
+msgid "Yes <small>(Like latin “A” and greek “Α”, alpha)</small>"
+msgstr "Ja <small>(wie lateinisches „A“ und griechisches „Α“, Alpha)</small>"
+
+#: src/js/components/cp-wizard.ts:232
+msgid "No <small>(I have no such pair in mind)</small>"
+msgstr "Nein <small>(mir fällt kein solches Paar ein)</small>"
+
+#: src/js/components/cp-wizard.ts:241
+msgid "Is it an archaic character or is it in use today?"
+msgstr "Ist ein altertümliches Zeichen oder wird es noch verwendet?"
+
+#: src/js/components/cp-wizard.ts:242
+msgid "Yep, noone would use that anymore!"
+msgstr "Ja, das würde heute keiner mehr verwenden!"
+
+#: src/js/components/cp-wizard.ts:243
+msgid "Nah, seen it yesterday in the newspaper"
+msgstr "Nö, hab’s erst gestern in der Zeitung gesehen"
+
+#: src/js/components/cp-wizard.ts:255
+msgid "Do you know the number of strokes the character has?"
+msgstr "Weißt du, wie viele Striche das Zeichen hat?"
+
+#: src/js/components/cp-wizard.ts:256
+msgid "This much"
+msgstr "So viele"
+
+#: src/js/components/cp-wizard.ts:257
+msgid "Nope, never counted them"
+msgstr "Nö, hab’ sie noch nie gezählt"
+
+#: src/js/components/cp-wizard.ts:267
+msgid "Do you happen to know the meaning of the character?"
+msgstr "Kennst du zufällig die Bedeutung des Zeichens?"
+
+#: src/js/components/cp-wizard.ts:268
+msgid "This is (part of) what I’m looking for"
+msgstr "Das ist (ein Teil von dem) wonach ich suche"
+
+#: src/js/components/cp-wizard.ts:269
+msgid "I don’t speak that language"
+msgstr "Ich spreche diese Sprache nicht"
+
+#: src/js/components/cp-wizard.ts:355
+msgid "You search for a specific character?"
+msgstr "Du suchst nach einem speziellen Zeichen?"
+
+#: src/js/components/cp-wizard.ts:356
+msgid "Answer the following questions and we try to figure out candidates."
+msgstr ""
+"Beantworte die folgenden Fragen und wir versuchen, Kandidaten zu finden."
+
+#: src/js/components/cp-wizard.ts:369
+msgid "Enough questions! Search now."
+msgstr "Genug Fragen! Jetzt suchen."
