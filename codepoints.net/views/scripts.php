@@ -39,10 +39,15 @@ include 'partials/header.php'; ?>
               <?=q(str_replace('_', ' ', $sc['name']))?><span class="visually-hidden">: </span>
               <span class="badge"><?=$sc['count']?><span class="visually-hidden"> <?=_q('code points')?></span></span>
             </summary>
-            <p><?php printf(__('%s%s%d%s characters%s are encoded in this script.'),
-              '<a rel="nofollow" href="/search?sc='.q($sc['iso']).'">',
-              '<span class="nchar">', $sc['count'], '</span>',
-              '</a>')?></p>
+            <p><?php if ($sc['count']):
+              printf(__('%s%s%d%s characters%s are encoded in this script.'),
+                '<a rel="nofollow" href="/search?sc='.q($sc['iso']).'">',
+                '<span class="nchar">', $sc['count'], '</span>',
+                '</a>');
+              else:
+                echo _q('Unicode does not contain characters for this script.') . ' ' .
+                     _q('This can have several reasons, amongst others that this script is not encoded yet or that it might contain characters of a different, already encoded script.');
+              endif ?></p>
             <?php if ($sc['abstract']): ?>
               <blockquote class="sc__abstract"><?=
                 strip_tags($sc['abstract'], '<p><b><strong class="selflink"><strong><em><i><var><sup><sub><tt><ul><ol><li><samp><small><hr><h2><h3><h4><h5><dfn><dl><dd><dt><u><abbr><big><blockquote><br><center><del><ins><kbd>') ?>
