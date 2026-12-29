@@ -15,7 +15,7 @@ $I->seeResponseCodeIs(200);
 $I->assertEquals(11, (int)$count);
 $I->see('11 Codepoints Found', 'h1');
 
-$I->amOnPage('/search?q=latin');
+$I->amOnPage('/search?gc=Lm');
 $count = $I->grabAttributeFrom('main', 'data-count');
 $I->assertTrue(ctype_digit($count));
 $I->expect('search to be reasonably confined');
