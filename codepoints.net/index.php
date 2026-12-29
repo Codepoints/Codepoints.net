@@ -84,6 +84,7 @@ try {
 }
 
 if (is_string($content)) {
+    header('Cache-control: max-age=3600');
     echo $content;
 } else {
     echo (new NotFound())($url, Router::getDependencies());
