@@ -21,7 +21,7 @@ export default defineConfig(async () => {
       manifest: true,
       outDir: 'codepoints.net/static/',
       rollupOptions: {
-        input: ['src/index.html', 'src/500.html', 'src/js/main.js', 'src/css/main.css', 'src/css/print.css'],
+        input: ['src/index.html', 'src/403.html', 'src/500.html', 'src/js/main.js', 'src/css/main.css', 'src/css/print.css'],
         output: {
           entryFileNames: '[name]-[hash].js',
           chunkFileNames: '[name]-[hash].js',
