@@ -39,5 +39,10 @@
       </nav>
     </footer>
     <script type="module" src="js/main.js"></script>
+    <script>
+if (/\/search\?k[a-zA-Z]/.test(location.href)) {
+  document.querySelector('main p').innerHTML = 'Unfortunately, searches for Unihan properties had to be disabled for now due to bot abuse. We hope to re-enable this feature in the future. Please try <a href="/search">a different search</a>.';
+}
+    </script>
   </body>
 </html>

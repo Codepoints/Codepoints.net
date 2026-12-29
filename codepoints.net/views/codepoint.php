@@ -205,6 +205,9 @@ include 'partials/header.php'; ?>
               }
               return cp(Codepoint::getCached(['cp' => hexdec($m[1]), 'name' => $m[0], 'gc' => 'Lo'], $db));
             }, (string)$value);
+          elseif (substr($key, 0, 1) === 'k'):
+            /* do not link to search for k* properties */
+            echo q($info->getLegend($key, $value));
           else:
             echo '<a rel="nofollow" href="';
             echo q(url('search?'.$key.'='.$value));
