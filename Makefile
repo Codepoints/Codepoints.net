@@ -48,8 +48,7 @@ views: codepoints.net/views/api.html
 .PHONY: views
 
 codepoints.net/views/api.html: openapi.yml
-	./node_modules/.bin/redoc-cli bundle "$<"
-	mv redoc-static.html "$@"
+	./node_modules/.bin/redocly build-docs "$<" --output="$@"
 
 test: test-php test-js test-codeception
 .PHONY: test

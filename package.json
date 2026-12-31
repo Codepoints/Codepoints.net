@@ -35,7 +35,7 @@
     "postcss-custom-media": "^12.0.4",
     "postcss-custom-media-generator": "^1.1.0",
     "postcss-preset-env": "^11.6.3",
-    "redoc-cli": "^0.13.8",
+    "@redocly/cli": "^2.99.0",
     "rollup-plugin-minify-html-literals": "^1.2.6",
     "typescript-eslint": "^8.15.0",
     "vite": "^8.4.6",
