@@ -128,7 +128,7 @@ msgstr "Rust"
 
 #: src/js/components/cp-representations.ts:150
 msgid "(click value to copy)"
-msgstr "(Wert klicken zum Kopieren)"
+msgstr "(Wert anklicken zum Kopieren)"
 
 #: src/js/components/cp-representations.ts:192
 msgid "remove from favorites"
@@ -184,7 +184,7 @@ msgid ""
 "HTML snippet:"
 msgstr ""
 "Bette diesen Codepunkt auf deiner eigenen Webseite ein, indem du das "
-"folgende HTML-Schnippsel kopierst:"
+"folgende HTML-Schnipsel kopierst und einfügst:"
 
 #: src/js/components/cp-btn-embed.ts:34
 msgid ""
@@ -293,7 +293,7 @@ msgstr "Eine afrikanische oder"
 
 #: src/js/components/cp-wizard.ts:107
 msgid "A European Swallow?"
-msgstr "Eine Europäische Schwalbe?"
+msgstr "Eine europäische Schwalbe?"
 
 #: src/js/components/cp-wizard.ts:113
 msgid "Where does the character appear usually?"
@@ -306,7 +306,8 @@ msgstr "Afrika <small>(ohne Arabisch)</small>"
 #: src/js/components/cp-wizard.ts:115
 msgid "America <small>(originally, <i>e. g.</i> Cherokee, not Latin)</small>"
 msgstr ""
-"Amerika <small>(ursprünglich, <i>z.B.</i> Cherokee, nicht lateinisch)</small>"
+"Amerika <small>(ursprünglich, <i>z.B.</i> Cherokee, nicht "
+"lateinisch)</small>"
 
 #: src/js/components/cp-wizard.ts:116
 msgid "Europe <small>(Latin, Cyrillic, …)</small>"
@@ -314,7 +315,7 @@ msgstr "Europa <small>(lateinisch, kyrillisch, ...)</small>"
 
 #: src/js/components/cp-wizard.ts:117
 msgid "Middle East"
-msgstr "Mittlerer Osten"
+msgstr "Naher Osten"
 
 #: src/js/components/cp-wizard.ts:118
 msgid "Central Asia"
@@ -381,7 +382,7 @@ msgstr "Ja, aber ich weiß nicht welches davon"
 
 #: src/js/components/cp-wizard.ts:152
 msgid "No, it’s uncased"
-msgstr "Nein, das trifft nicht zu"
+msgstr "Nein, es hat keine Groß-/Kleinschreibung"
 
 #: src/js/components/cp-wizard.ts:170
 msgid "Is the character some kind of symbol or dingbat?"
@@ -399,8 +400,8 @@ msgstr "Nein <small>(aber es ist eine Art Steuerzeichen)</small>"
 #: src/js/components/cp-wizard.ts:173
 msgid "No <small>(It may appear in text, like letters or punctuation)</small>"
 msgstr ""
-"Nein <small>(es taucht auch in Text auf, wie Buchstaben oder Interpunktion)</"
-"small>"
+"Nein <small>(es taucht auch in Text auf, wie Buchstaben oder "
+"Interpunktion)</small>"
 
 #: src/js/components/cp-wizard.ts:187
 msgid "Is the character some kind of punctuation?"
@@ -411,9 +412,11 @@ msgid "Is the character incomplete on its own, like a diacritic sign?"
 msgstr "Ist das Zeichen für sich allein unvollständig, wie Umlaut-Punkte?"
 
 #: src/js/components/cp-wizard.ts:202
-msgid "Yes <small>(It’s usually found together with another character)</small>"
+msgid ""
+"Yes <small>(It’s usually found together with another character)</small>"
 msgstr ""
-"Ja <small>(es findet sich üblicherweise zusammen mit anderen Zeichen)</small>"
+"Ja <small>(es findet sich üblicherweise zusammen mit anderen "
+"Zeichen)</small>"
 
 #: src/js/components/cp-wizard.ts:203
 msgid "No <small>(It stands on its own)</small>"
@@ -429,10 +432,11 @@ msgstr "Ja <small>(es basiert auf zwei oder mehr anderen Zeichen)</small>"
 
 #: src/js/components/cp-wizard.ts:217
 msgid ""
-"Sort of <small>(It’s got some quiggly lines or dots, like “Ä” or “ٷ”)</small>"
+"Sort of <small>(It’s got some quiggly lines or dots, like “Ä” or "
+"“ٷ”)</small>"
 msgstr ""
-"So ungefähr <small>(es hat so komische Haken und Punkte wie „Ä“ oder „ٷ“)</"
-"small>"
+"So ungefähr <small>(es hat so komische Haken und Punkte wie „Ä“ oder "
+"„ٷ“)</small>"
 
 #: src/js/components/cp-wizard.ts:218
 msgid "No <small>(It is a genuine character)</small>"
@@ -454,7 +458,7 @@ msgstr "Nein <small>(mir fällt kein solches Paar ein)</small>"
 
 #: src/js/components/cp-wizard.ts:241
 msgid "Is it an archaic character or is it in use today?"
-msgstr "Ist ein altertümliches Zeichen oder wird es noch verwendet?"
+msgstr "Ist es ein altertümliches Zeichen oder wird es noch verwendet?"
 
 #: src/js/components/cp-wizard.ts:242
 msgid "Yep, noone would use that anymore!"
