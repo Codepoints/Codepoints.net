@@ -124,16 +124,16 @@ class FavoritesManager {
 export class CpRepresentations extends LitElement {
 
   @property({ type: Number })
-  declare cp = null;
+  cp = null;
 
   @property({ type: Boolean })
-  declare allShown = false;
+  allShown = false;
 
   @property({ type: FavoritesManager })
-  declare favorites = null;
+  favorites = null;
 
   @property({ type: Array })
-  declare _representations = null;
+  _representations = null;
 
   constructor() {
     super();

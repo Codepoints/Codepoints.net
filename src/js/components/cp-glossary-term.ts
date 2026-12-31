@@ -60,7 +60,7 @@ export class CpGlossaryTerm extends LitElement {
   `;
 
   @property()
-  declare term = '';
+  term = '';
 
   connectedCallback() {
     super.connectedCallback();

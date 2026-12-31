@@ -327,10 +327,10 @@ q_archaic.setNextForAnswer('', q_confuse);
 @customElement('cp-wizard')
 export class CpWizard extends LitElement {
   @property()
-  declare lastAnsweredQuestion = null;
+  lastAnsweredQuestion = null;
 
   @property()
-  declare loadResults = false;
+  loadResults = false;
 
   constructor() {
     super();

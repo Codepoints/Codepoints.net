@@ -64,10 +64,10 @@ export class CpSearchBoolean extends LitElement {
   `;
 
   @property()
-  declare select: HTMLSelectElement;
+  select: HTMLSelectElement;
 
   @property()
-  declare value = '';
+  value = '';
 
   connectedCallback() {
     super.connectedCallback();

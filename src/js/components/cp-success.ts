@@ -4,7 +4,7 @@ import {customElement, property} from 'lit/decorators.js';
 @customElement('cp-success')
 export class CpSuccess extends LitElement {
   @property()
-  declare duration: int;
+  duration: int;
 
   createRenderRoot() {
     return this;

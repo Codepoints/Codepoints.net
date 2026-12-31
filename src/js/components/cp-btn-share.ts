@@ -18,7 +18,7 @@ const services = {
 export class CpBtnShare extends LitElement {
 
   @property({ type: Boolean, reflect: true })
-  declare disabled = false;
+  disabled = false;
 
   _doShare(event) {
     if (this.disabled) {

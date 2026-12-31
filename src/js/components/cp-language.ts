@@ -5,10 +5,10 @@ import { gettext as _ } from '../_i18n.ts';
 @customElement('cp-language')
 export class CpLanguage extends LitElement {
   @property()
-  declare currentLanguage : string;
+  currentLanguage : string;
 
   @property()
-  declare languages : Array = [];
+  languages : Array = [];
 
   constructor() {
     super();

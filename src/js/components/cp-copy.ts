@@ -6,10 +6,10 @@ import {getClosest, getMaxSensitivity} from '../_site-tools.ts';
 @customElement('cp-copy')
 export class CpCopy extends LitElement {
   @property()
-  declare content = '';
+  content = '';
 
   @property({ type: Boolean, reflect: true })
-  declare disabled = false;
+  disabled = false;
 
   connectedCallback() {
     super.connectedCallback();

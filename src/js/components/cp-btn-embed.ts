@@ -8,7 +8,7 @@ import {getClosest, getMaxSensitivity} from '../_site-tools.ts';
 export class CpBtnEmbed extends LitElement {
 
   @property({ type: Boolean, reflect: true })
-  declare disabled = false;
+  disabled = false;
 
   connectedCallback() {
     super.connectedCallback();

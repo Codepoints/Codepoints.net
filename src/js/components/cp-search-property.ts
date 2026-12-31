@@ -101,13 +101,13 @@ export class CpSearchProperty extends LitElement {
   `;
 
   @property()
-  declare checked = 0;
+  checked = 0;
 
   @property()
-  declare all = 0;
+  all = 0;
 
   @property()
-  declare elements: Array;
+  elements: Array;
 
   connectedCallback() {
     super.connectedCallback();

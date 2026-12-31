@@ -5,7 +5,7 @@ import { CpMenu } from './cp-menu.ts';
 @customElement('cp-navigation')
 export class CpNavigation extends LitElement {
   @property()
-  declare menu: CpMenu;
+  menu: CpMenu;
 
   connectedCallback() {
     super.connectedCallback();

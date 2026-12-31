@@ -12,7 +12,7 @@ import { gettext as _ } from '../_i18n.ts';
 @customElement('cp-darkmode')
 export class CpDarkmode extends LitElement {
   @property()
-  declare isDark = null;
+  isDark = null;
 
   constructor() {
     super();
