@@ -54,3 +54,13 @@ services:
       - test
     depends_on:
       - web
+
+  release:
+    container_name: codepoints-release
+    build:
+      context: .
+      dockerfile: dev/release.Dockerfile
+    volumes:
+      - .:/app
+    profiles:
+      - release

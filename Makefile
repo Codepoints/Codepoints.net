@@ -13,6 +13,10 @@ ifeq ($(DEBUG), 1)
 	COMPOSER_ARGS :=
 endif
 
+PHPCS_ARGS :=
+PSALM_ARGS := --show-info=true
+VITE_ARGS :=
+
 all: css sw fonts views
 .PHONY: all
 
@@ -20,7 +24,7 @@ css: vite-build
 .PHONY: css
 
 vite-build:
-	@npm run build
+	@npm run build $(VITE_ARGS)
 .PHONY: vite-build
 
 fonts: src/fonts/Literata.woff2 src/fonts/Literata-Italic.woff2
@@ -54,11 +58,11 @@ test-php: test-phpcs test-php-psalm
 .PHONY: test-php
 
 test-phpcs:
-	@./codepoints.net/vendor/bin/phpcs
+	@./codepoints.net/vendor/bin/phpcs $(PHPCS_ARGS)
 .PHONY: test-phpcs
 
 test-php-psalm:
-	@./codepoints.net/vendor/bin/psalm --show-info=true --php-version=8.5
+	@./codepoints.net/vendor/bin/psalm --php-version=8.5 $(PSALM_ARGS)
 .PHONY: test-php-psalm
 
 test-js:
