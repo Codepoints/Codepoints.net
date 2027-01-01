@@ -27,7 +27,7 @@ mb_internal_encoding('UTF-8');
 Analog::$format = '[%2$s] [codepoints:%3$s] %4$s'."\n";
 Analog::$default_level = Analog::DEBUG;
 Analog::handler(Threshold::init(
-    LevelName::init(Stderr::init()),
+    [LevelName::init(Stderr::init()), 'log'],
     (($_ENV['CODEPTS_LOG_LEVEL'] ?? '') === 'DEBUG' || PHP_SAPI === 'cli')?
         Analog::DEBUG : Analog::ERROR
 ));

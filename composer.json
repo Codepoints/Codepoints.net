@@ -1,5 +1,6 @@
 {
     "name": "codepoints/codepoints.net",
+    "version": "18.0.0",
     "description": "A visual guide to the wonders of Unicode",
     "license": "proprietary",
     "config": {
@@ -10,11 +11,11 @@
     },
     "require": {
         "michelf/php-markdown": "^2.0",
-        "analog/analog": "1.0.20-stable",
+        "analog/analog": "1.0.21-stable",
         "willdurand/negotiation": "^3.0",
-        "gettext/gettext": "^5.5",
-        "matomo/matomo-php-tracker": "^3.0",
-        "symfony/cache": "^8.0"
+        "gettext/gettext": "^5.8.0",
+        "matomo/matomo-php-tracker": "^4.0.1",
+        "symfony/cache": "^8.2.3"
     },
     "autoload": {
         "files": [
@@ -29,12 +30,12 @@
         }
     },
     "require-dev": {
-        "vimeo/psalm": "^6.16",
-        "squizlabs/php_codesniffer": "^4.0",
-        "codeception/codeception": "^5.3",
+        "vimeo/psalm": "^7.62.0",
+        "squizlabs/php_codesniffer": "^4.0.5",
+        "codeception/codeception": "^5.4.0",
         "codeception/module-asserts": "^3.3",
         "codeception/module-phpbrowser": "^4.0",
-        "codeception/module-rest": "^3.3",
-        "codeception/module-webdriver": "^4.0"
+        "codeception/module-rest": "^3.5.0",
+        "codeception/module-webdriver": "^4.1.0"
     }
 }
