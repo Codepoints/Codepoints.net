@@ -39,7 +39,7 @@ final class Problem extends JsonRunner {
             'api_version' => '1',
             'bugtracker' => 'https://github.com/Boldewyn/Codepoints.net/issues',
             'feedback' => 'info@codepoints.net',
-            'twitter' => 'https://twitter.com/CodepointsNet',
+            'mastodon' => 'https://typo.social/@Codepoints',
         ];
     }
 
