@@ -47,7 +47,7 @@ msgstr "No hay ningún bloque definido en este plano."
 #: codepoints.net/views/500.php:5
 #, php-format
 msgid "If this problem persists, please tell us on %sTwitter%s or via %se-mail%s."
-msgstr "Si este problema persiste, háganoslo saber en %sTwitter%s o mediante %se-mail%s."
+msgstr "Si este problema persiste, avísanos en %sTwitter%s o por %scorreo electrónico%s."
 
 #: codepoints.net/views/block.php:32
 #, php-format
@@ -57,17 +57,17 @@ msgstr "Bloque de U+%04X a U+%04X."
 #: codepoints.net/views/block.php:33
 #, php-format
 msgid "This block was introduced in Unicode version %s (%s). It contains %s codepoints."
-msgstr "Este bloque fue introducido en la versión de Unicode %s (%s). Contiene %s puntos de código."
+msgstr "Este bloque se introdujo en la versión %s de Unicode (%s). Contiene %s puntos de código."
 
 #: codepoints.net/views/block.php:39
 #, php-format
 msgid "The %sWikipedia%s provides the following information on block %s:"
-msgstr "El %sWikipedia%s proporciona la siguiente información en bloque %s:"
+msgstr "%sWikipedia%s proporciona la siguiente información sobre el bloque %s:"
 
 #: codepoints.net/views/block.php:47
 #, php-format
 msgid "This block has not defined any codepoints between U+%04X and U+%04X."
-msgstr "Este bloque no ha definido ningún puntos entre U+%04X y U+%04X."
+msgstr "Este bloque no tiene definido ningún punto de código entre U+%04X y U+%04X."
 
 #: codepoints.net/views/block.php:49
 msgid "Chart at Unicode.org"
@@ -107,7 +107,7 @@ msgstr "copiar al portapapeles"
 
 #: codepoints.net/views/codepoint.php:65
 msgid "embed this codepoint"
-msgstr "empotrar este punto de código"
+msgstr "insertar este punto de código"
 
 #: codepoints.net/views/codepoint.php:71
 msgid "This codepoint doesn’t exist."
@@ -126,7 +126,7 @@ msgstr ""
 #: codepoints.net/views/codepoint.php:94
 #, php-format
 msgid "The %sWikipedia%s has the following information about this codepoint:"
-msgstr "El %sWikipedia%s tiene la siguiente información acerca de este punto de código:"
+msgstr "%sWikipedia%s tiene la siguiente información sobre este punto de código:"
 
 #: codepoints.net/views/codepoint.php:102
 msgid "Representations"
@@ -158,7 +158,7 @@ msgstr "Valor"
 
 #: codepoints.net/views/codepoint.php:191
 msgid "not a number"
-msgstr ""
+msgstr "no es un número"
 
 #: codepoints.net/views/planes.php:19
 msgid "The Unicode standard arranges the characters in 17 so-called planes of a bit more than 65,000 codepoints (2<sup>16</sup> to be precise) each."
@@ -175,7 +175,7 @@ msgstr "Algunos planos aún no están definidos y se completarán en una fecha p
 #: codepoints.net/views/planes.php:22
 #, php-format
 msgid "The most common characters live in the almost full %s."
-msgstr "Los caracteres más comunes viven en el %s casi completo."
+msgstr "Los caracteres más comunes se encuentran en el %s, que está casi completo."
 
 #: codepoints.net/views/planes.php:23
 msgid "Basic Multilingual Plane"
@@ -206,19 +206,19 @@ msgstr "Los puntos de código definidos allí son <em>privados</em>, es decir, n
 
 #: codepoints.net/views/planes.php:31
 msgid "second plane"
-msgstr "plano segundo"
+msgstr "segundo plano"
 
 #: codepoints.net/views/planes.php:32
 msgid "Supplementary Ideographic Plane"
-msgstr "Plano suplementario ideográfico"
+msgstr "Plano ideográfico suplementario"
 
 #: codepoints.net/views/planes.php:33
 msgid "Supplementary Special Purpose Plane"
-msgstr "Plano de propósito especial"
+msgstr "Plano suplementario de propósito especial"
 
 #: codepoints.net/views/index.php:9
 msgid "Codepoints"
-msgstr ""
+msgstr "Puntos de código"
 
 #: codepoints.net/views/index.php:22
 msgid ""
@@ -230,11 +230,11 @@ msgstr ""
 
 #: codepoints.net/views/index.php:26
 msgid "Search a Character"
-msgstr "Busca un carácter"
+msgstr "Buscar un carácter"
 
 #: codepoints.net/views/index.php:27
 msgid "Enter a single character, like “丙” or “A”, or a term that describes the character, like “cyrillic” or “grass”"
-msgstr "Escriba un solo carácter, como \"丙\" o \"A\", o un término que describe el carácter como “cyrillic” o “hierba”"
+msgstr "Escribe un solo carácter, como «丙» o «A», o un término que describa el carácter, como “cyrillic” o “hierba”"
 
 #: codepoints.net/views/index.php:28 codepoints.net/views/index.php:70
 #: codepoints.net/views/partials/form-fullsearch.php:47
@@ -260,7 +260,7 @@ msgstr "shavian"
 
 #: codepoints.net/views/index.php:33
 msgid "emoji"
-msgstr "emoyi"
+msgstr "emoji"
 
 #: codepoints.net/views/index.php:37
 msgid "Start here:"
@@ -268,19 +268,19 @@ msgstr "Empieza aquí:"
 
 #: codepoints.net/views/index.php:37
 msgid "Browse one by one through blocks of characters"
-msgstr "Examinar uno por uno a través de bloques de caracteres"
+msgstr "Explorar los bloques de caracteres uno por uno"
 
 #: codepoints.net/views/index.php:38
 msgid "Browse Codepoints"
-msgstr "Buscar puntos de código"
+msgstr "Explorar puntos de código"
 
 #: codepoints.net/views/index.php:41
 msgid "Need help?"
-msgstr "¿Necesita ayuda?"
+msgstr "¿Necesitas ayuda?"
 
 #: codepoints.net/views/index.php:41
 msgid "Answer questions to find matching characters"
-msgstr "Responder a las preguntas de encontrar caracteres coincidentes"
+msgstr "Responde a preguntas para encontrar caracteres coincidentes"
 
 #: codepoints.net/views/index.php:42
 msgid "Find My Codepoint"
@@ -288,11 +288,11 @@ msgstr "Encontrar mi punto de código"
 
 #: codepoints.net/views/index.php:45
 msgid "Expert Search!"
-msgstr "Búsqueda experta!"
+msgstr "¡Búsqueda experta!"
 
 #: codepoints.net/views/index.php:45
 msgid "Search for characters with particular properties"
-msgstr "Busque de caracteres con propiedades particulares"
+msgstr "Busca caracteres con propiedades concretas"
 
 #: codepoints.net/views/index.php:46
 msgid "Search Codepoint"
@@ -340,10 +340,10 @@ msgid ""
 "      not fully sure, try %s, to narrow down the candidates. Or maybe you\n"
 "      are more daring and want %s?"
 msgstr ""
-"Todos los puntos de código están organizados en 17 %s llamados. Estos planos se dividen a su vez en varios bloques, siendo\n"
-" %s el primero. Puede navegar uno por uno comenzando con\n"
-" el primer punto de código, %s o %s para un carácter específico. Si no está\n"
-" completamente seguro, pruebe con %s para reducir los candidatos. ¿O tal vez eres más atrevido y quieres %s?"
+"Todos los puntos de código están organizados en 17 %s. Estos planos se dividen a su vez en varios bloques, siendo\n"
+" %s el primero. Puedes explorarlos uno por uno empezando por\n"
+" el primer punto de código, %s, o %s para buscar un carácter específico. Si no estás\n"
+" completamente seguro, prueba %s para reducir los candidatos. ¿O quizá te atreves a más y quieres %s?"
 
 #: codepoints.net/views/index.php:67
 msgid "planes"
@@ -478,17 +478,17 @@ msgstr "Saltar al formulario de búsqueda"
 
 #: codepoints.net/views/search.php:25
 msgid "The following codepoints match:"
-msgstr ""
+msgstr "Coinciden los siguientes puntos de código:"
 
 #: codepoints.net/views/search.php:34
 #, php-format
 msgid "%s block matches %s:"
-msgstr ""
+msgstr "%s bloque coincide con %s:"
 
 #: codepoints.net/views/search.php:34
 #, php-format
 msgid "%s blocks match %s:"
-msgstr ""
+msgstr "%s bloques coinciden con %s:"
 
 #: codepoints.net/views/search.php:43
 msgid "Search for code points:"
@@ -496,15 +496,15 @@ msgstr "Busca puntos de código:"
 
 #: codepoints.net/views/search.php:48
 msgid "Choose properties of code points to search for."
-msgstr ""
+msgstr "Elige las propiedades de los puntos de código que quieres buscar."
 
 #: codepoints.net/views/search.php:49
 msgid "The easiest is the “free search” field where you can place any information that you have."
-msgstr "El más sencillo es el campo «búsqueda libre», en el que puede colocar cualquier información que tenga."
+msgstr "Lo más sencillo es el campo «búsqueda libre», en el que puedes introducir cualquier información que tengas."
 
 #: codepoints.net/views/search.php:50
 msgid "We will then try our best to match code points with it."
-msgstr ""
+msgstr "Haremos todo lo posible por encontrar puntos de código que coincidan."
 
 #: codepoints.net/views/search.php:52
 msgid "If you know a part of the actual Unicode name enter it in the “name” field."
@@ -528,7 +528,7 @@ msgstr ""
 
 #: codepoints.net/views/search.php:61
 msgid "Click “search” to start the search."
-msgstr "Pulse en «Buscar» para emprender la búsqueda."
+msgstr "Haz clic en «Buscar» para iniciar la búsqueda."
 
 #: codepoints.net/views/search.php:64
 msgid "On code point detail pages you can click the values in the property description to be guided to a search page that shows code points with the same property."
@@ -552,7 +552,7 @@ msgstr ""
 
 #: codepoints.net/views/partials/form-fullsearch.php:39
 msgid "any"
-msgstr ""
+msgstr "cualquiera"
 
 #: codepoints.net/views/partials/form-fullsearch.php:40
 msgid "yes"
@@ -581,11 +581,11 @@ msgstr ""
 #: codepoints.net/views/partials/footer.php:5
 #, php-format
 msgid "Currently displaying Unicode version %s."
-msgstr "Actualmente mostrando la versión Unicode %s."
+msgstr "Se muestra actualmente la versión %s de Unicode."
 
 #: codepoints.net/views/partials/footer.php:6
 msgid "Read more about this site."
-msgstr "Conozca más sobre este sitio."
+msgstr "Conoce más sobre este sitio."
 
 #: codepoints.net/views/partials/footer.php:9
 msgid "Mastodon"
@@ -618,7 +618,7 @@ msgstr "Busca en codepoints.net:"
 #: codepoints.net/views/partials/codepoint-description.php:20
 #, php-format
 msgid "U+%04X was added to Unicode in version %s (%s). It belongs to the block %s in the %s."
-msgstr "U +%04X fue agregado a Unicode en la versión %s (%s). Pertenece al bloque %s en el %s."
+msgstr "U+%04X se añadió a Unicode en la versión %s (%s). Pertenece al bloque %s del %s."
 
 #: codepoints.net/views/partials/codepoint-description.php:30
 #, php-format
@@ -823,12 +823,12 @@ msgstr "UTF-32"
 
 #: codepoints.net/views/partials/codepoint-representations.php:34
 msgid "URL-Quoted"
-msgstr ""
+msgstr "Codificado para URL"
 
 #: codepoints.net/views/partials/codepoint-representations.php:37
 #: codepoints.net/views/partials/codepoint-representations.php:58
 msgid "HTML-Escape"
-msgstr ""
+msgstr "Escape HTML"
 
 #: codepoints.net/views/partials/codepoint-representations.php:45
 msgid "approx. ISO-8859-1, Latin 1, “us-ascii”, ..."
@@ -836,7 +836,7 @@ msgstr "aprox. ISO-8859-1, Latin 1, “us-ascii”,..."
 
 #: codepoints.net/views/partials/codepoint-representations.php:45
 msgid "Wrong windows-1252 Mojibake"
-msgstr "Mojibake mal de windows-1252"
+msgstr "Mojibake erróneo de Windows-1252"
 
 #: codepoints.net/views/partials/codepoint-representations.php:51
 msgid "abbreviation"
@@ -869,11 +869,11 @@ msgstr "quimera"
 #: codepoints.net/views/partials/codepoint-representations.php:66
 #, php-format
 msgid "Encoding: %s (hex bytes)"
-msgstr "Codificación: %s (hexadecimales bytes)"
+msgstr "Codificación: %s (bytes hexadecimales)"
 
 #: codepoints.net/views/about.php:9
 msgid "Finding Characters"
-msgstr "Descubrimiento de caracteres"
+msgstr "Cómo encontrar caracteres"
 
 #: codepoints.net/views/about.php:11
 #, php-format
@@ -912,7 +912,7 @@ msgstr ""
 
 #: codepoints.net/views/about.php:27
 msgid "Do you know the character’s shape?"
-msgstr "¿Conoce la forma del carácter?"
+msgstr "¿Conoces la forma del carácter?"
 
 #: codepoints.net/views/about.php:28
 #, php-format
@@ -1053,8 +1053,8 @@ msgid ""
 "Included characters must be well defined and\n"
 "        distinguished from others."
 msgstr ""
-"Caracteres incluidos deben ser bien definidas y \n"
-" se distingue de los demás."
+"Los caracteres incluidos deben estar bien definidos y \n"
+" distinguirse de los demás."
 
 #: codepoints.net/views/about.php:105
 msgid "Plain Text:"
@@ -1065,8 +1065,8 @@ msgid ""
 "Characters in the standard are <em>text</em> and\n"
 "        never mark-up or metacharacters."
 msgstr ""
-"Caracteres de la norma son <em>texto</em> y\n"
-" nunca mark-up o metacaracteres."
+"Los caracteres de la norma son <em>texto</em> y\n"
+" nunca marcado ni metacaracteres."
 
 #: codepoints.net/views/about.php:107
 msgid "Logical order:"
@@ -1077,8 +1077,8 @@ msgid ""
 "In bidirectional text are the characters\n"
 "        stored in logical order, not in a way that the representaion suggests."
 msgstr ""
-"En texto bidireccional son los caracteres\n"
-" almacenados en orden lógico, no de una manera que sugiere la representación."
+"En un texto bidireccional, los caracteres se\n"
+" almacenan en orden lógico, no según sugiera la representación."
 
 #: codepoints.net/views/about.php:109
 msgid "Unification:"
@@ -1116,7 +1116,7 @@ msgstr ""
 
 #: codepoints.net/views/about.php:119
 msgid "Convertibility:"
-msgstr ""
+msgstr "Convertibilidad:"
 
 #: codepoints.net/views/about.php:119
 msgid ""
@@ -1425,11 +1425,11 @@ msgstr "Glosario de términos"
 
 #: codepoints.net/lib/Controller/StaticPage.php:22
 msgid "This glossary explains central terms of the Unicode standard and character encodings in general."
-msgstr "Este glosario explica los términos centrales del Unicode estándar y codificaciones de los carácteres en general."
+msgstr "Este glosario explica los términos fundamentales del estándar Unicode y de las codificaciones de caracteres en general."
 
 #: codepoints.net/lib/Controller/StaticPage.php:25
 msgid "You are off-line"
-msgstr ""
+msgstr "Estás sin conexión"
 
 #: codepoints.net/lib/Controller/StaticPage.php:26
 msgid "You are currently off-line. Pages, that you visited recently, should still be available, though."
@@ -1473,7 +1473,7 @@ msgstr ""
 #: codepoints.net/lib/Controller/Search.php:98
 #, php-format
 msgid "%s Codepoints%s Found"
-msgstr "%s puntos de código%s encuentran"
+msgstr "%s puntos de código%s encontrados"
 
 #: codepoints.net/lib/Controller/Search.php:99
 #, php-format
@@ -1483,16 +1483,16 @@ msgstr "1 punto de código%s encontrado"
 #: codepoints.net/lib/Controller/Search.php:100
 #, php-format
 msgid "No Codepoints%s Found"
-msgstr "No puntos de código%s encontrado"
+msgstr "No se encontraron puntos de código%s"
 
 #: codepoints.net/lib/Controller/Search.php:102
 msgid "No codepoints match the given search."
-msgstr "No hay puntos coinciden con la búsqueda."
+msgstr "Ningún punto de código coincide con la búsqueda."
 
 #: codepoints.net/lib/Controller/Search.php:105
 #, php-format
 msgid "%s codepoints match the given search for %s properties."
-msgstr "%s puntos coinciden con la búsqueda para %s propiedades."
+msgstr "%s puntos de código coinciden con la búsqueda de las propiedades %s."
 
 #: codepoints.net/lib/Controller/Search.php:107
 #, php-format
@@ -1503,6 +1503,7 @@ msgstr "Esta es la página %s de %s."
 #, php-format
 msgid "The Unicode block %s contains the codepoints from U+%04X to U+%04X."
 msgstr ""
+"El bloque de Unicode %s contiene los puntos de código de U+%04X a U+%04X."
 
 #: codepoints.net/lib/Controller/Error.php:20
 msgid "Problem"
@@ -1510,7 +1511,7 @@ msgstr "Problema"
 
 #: codepoints.net/lib/Controller/Error.php:21
 msgid "Unfortunately, there is a problem with this page."
-msgstr ""
+msgstr "Lamentablemente, hay un problema con esta página."
 
 #: codepoints.net/lib/Controller/NotFound.php:16
 msgid "Page not Found"
@@ -1528,7 +1529,7 @@ msgstr "Punto de código U+%04X no encontrado"
 #: codepoints.net/lib/Controller/NotFound.php:24
 #, php-format
 msgid "The point U+%04X is no valid Unicode codepoint."
-msgstr "El punto U+%04X no es válido punto de código Unicode."
+msgstr "El punto U+%04X no es un punto de código Unicode válido."
 
 #: codepoints.net/lib/Controller/Plane.php:30
 #, php-format
@@ -1537,7 +1538,7 @@ msgstr "El plano de Unicode %s contiene %s bloques y abarca puntos de código de
 
 #: codepoints.net/lib/Controller/Index.php:20
 msgid "Find all Unicode characters from Hieroglyphs to Dingbats"
-msgstr "Encontrar todos los carácteres Unicode de jeroglíficos a Dingbats"
+msgstr "Encuentra todos los caracteres Unicode, desde jeroglíficos hasta dingbats"
 
 #: codepoints.net/lib/Controller/Index.php:21
 msgid "Codepoints is a site dedicated to Unicode and all things related to codepoints, characters, glyphs and internationalization."
@@ -1564,7 +1565,7 @@ msgstr "Sí"
 
 #: codepoints.net/lib/Unicode/PropertyInfo/properties.php:4
 msgid "Code Point"
-msgstr ""
+msgstr "Punto de código"
 
 #: codepoints.net/lib/Unicode/PropertyInfo/properties.php:5
 msgid "Age"
@@ -1620,7 +1621,7 @@ msgstr ""
 
 #: codepoints.net/lib/Unicode/PropertyInfo/properties.php:18
 msgid "Composition Exclusion"
-msgstr "Exclusión de descomposición"
+msgstr "Exclusión de composición"
 
 #: codepoints.net/lib/Unicode/PropertyInfo/properties.php:19
 msgid "Full Composition Exclusion"
